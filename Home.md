@@ -14,22 +14,44 @@ require __DIR__ . '/vendor/autoload.php';
 $libimagephp = new Jonasdamher\Libimagephp\Image();
 ```
 
-### Basic functions
+### Starter template
 
-Specify the path where the images will be saved.
+Basic configuration to use the library.
 
 ```
+require __DIR__ . '/vendor/autoload.php';
+
+$libimagephp = new Jonasdamher\Libimagephp\Image();
+
 $libimagephp->path->set('public/images/users/');
-```
-
-Specify input name of the form.
-
-```
 $libimagephp->nameImputFile('image_user');
-```
 
-Upload image.
-
-```
 $upload = $libimagephp->upload();
+
+```
+
+What does the variable $upload return to you if it successful? 
+
+For example.
+
+```
+[
+  "valid" => true,
+  "filename" => "myImage.png",
+  "errors" => []
+]
+```
+
+What does the variable $upload return to you if it fails? 
+
+For example.
+
+```
+[
+  "valid" => false,
+  "filename" => null,
+  "errors" => [
+    0 => "Dont exist path, your path is (public/images/users/)."
+  ]
+]
 ```
