@@ -1,5 +1,6 @@
+Other opctional functions
 
-**Maximum allowed size**
+## Maximum allowed size
 
 Specify the maximum size of the image, must be specified in bytes, by default *2097152 bytes* (2 MB).
 
@@ -7,7 +8,7 @@ Specify the maximum size of the image, must be specified in bytes, by default *2
 $libimagephp->maxSize(1048576);
 ```
 
-**Scale**
+## Scale
 
 Image scale (2 parameters, width and height).
 
@@ -17,7 +18,7 @@ By default the width is equal to height, if specify only width.
 $libimagephp->scale->set(200, 320);
 ```
 
-**Contrast**
+## Contrast
 
 Specify contrast of the image (has options low, medium and high).
 
@@ -25,7 +26,7 @@ Specify contrast of the image (has options low, medium and high).
 $libimagephp->contrast->set('low');
 ```
 
-**Conversion**
+## Conversion
 
 Transform image to another format (has options webp, png or jpeg).
 
@@ -33,7 +34,9 @@ Transform image to another format (has options webp, png or jpeg).
 $libimagephp->conversionTo('webp');
 ```
 
-**Crop**
+## Crop
+
+**Shape**
 
 Image clipping shape (has options square, circle, h_rectangle and v_rectangle).
 
@@ -41,13 +44,15 @@ Image clipping shape (has options square, circle, h_rectangle and v_rectangle).
 $libimagephp->crop->shape->set('square');
 ```
 
+**Position**
+
 Specify crop position of the image (left, right, top, bottom, center) (Experimental).
 
 ```
 $libimagephp->crop->position->set('right');
 ```
 
-**Image required**
+## Image required
 
 Specify that the image is required.
 
@@ -55,7 +60,7 @@ Specify that the image is required.
 $libimagephp->required();
 ```
 
-**Prefix name**
+## Prefix name
 
 Specify prefix in image name, example "user-myImage.png".
 
