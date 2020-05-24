@@ -1,7 +1,15 @@
 Welcome to the libimagephp wiki!
 
-How to download libimagephp with composer?
+Installation
 
 ```
 composer require jonasdamher/libimagephp
+```
+
+Usage
+
+```
+require __DIR__ . '/vendor/autoload.php';
+
+$libimagephp = new Jonasdamher\Libimagephp\Image();
 ```
