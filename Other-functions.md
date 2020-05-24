@@ -1,4 +1,4 @@
-Other opctional functions
+Other optional functions
 
 ## Maximum allowed size
 
