@@ -20,7 +20,13 @@ $libimagephp->scale->set(200, 320);
 
 ## Contrast
 
-Specify contrast of the image (has options low, medium and high).
+Specify contrast of the image.
+
+Options:
+
+* low
+* medium 
+* high
 
 ```
 $libimagephp->contrast->set('low');
@@ -28,7 +34,13 @@ $libimagephp->contrast->set('low');
 
 ## Conversion
 
-Transform image to another format (has options webp, png or jpeg).
+Transform image to another format.
+
+Options:
+
+* webp
+* png 
+* jpeg
 
 ```
 $libimagephp->conversionTo('webp');
@@ -38,7 +50,14 @@ $libimagephp->conversionTo('webp');
 
 **Shape**
 
-Image clipping shape (has options square, circle, h_rectangle and v_rectangle).
+Image clipping shape.
+
+Options:
+
+* square
+* circle
+* h_rectangle 
+* v_rectangle
 
 ```
 $libimagephp->crop->shape->set('square');
@@ -46,7 +65,19 @@ $libimagephp->crop->shape->set('square');
 
 **Position**
 
-Specify crop position of the image (left, right, top, bottom, center) (Experimental).
+Specify crop position of the image (Experimental).
+
+Options:
+
+* center
+* left
+* right
+* top
+* topLeft
+* topRight
+* bottom
+* bottomLeft
+* bottomRight
 
 ```
 $libimagephp->crop->position->set('right');
