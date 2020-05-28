@@ -43,7 +43,7 @@ Options:
 * jpeg
 
 ```
-$libimagephp->conversionTo('webp');
+$libimagephp->conversion->set('webp');
 ```
 
 ## Crop
