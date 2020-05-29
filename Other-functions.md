@@ -67,6 +67,8 @@ $libimagephp->crop->shape->set('square');
 
 Specify crop position of the image (Experimental).
 
+Default option is center.
+
 Options:
 
 * center
@@ -96,5 +98,5 @@ $libimagephp->required();
 Specify prefix in image name, example "user-myImage.png".
 
 ```
-$libImage->prefixName('user');
+$libImage->prefixName('user-');
 ```
