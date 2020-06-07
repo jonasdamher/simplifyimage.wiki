@@ -5,7 +5,7 @@ Other optional functions
 Specify the maximum size of the image, must be specified in bytes, by default *2097152 bytes* (2 MB).
 
 ```
-$libimagephp->maxSize(1048576);
+$simplifyImage->maxSize(1048576);
 ```
 
 ## Scale
@@ -15,7 +15,7 @@ Image scale (2 parameters, width and height).
 By default the width is equal to height, if specify only width.
 
 ```
-$libimagephp->scale->set(200, 320);
+$simplifyImage->scale->set(200, 320);
 ```
 
 ## Contrast
@@ -26,10 +26,10 @@ Options:
 
 * low
 * medium 
-* high
+* hight
 
 ```
-$libimagephp->contrast->set('low');
+$simplifyImage->contrast->set('low');
 ```
 
 ## Conversion
@@ -43,7 +43,7 @@ Options:
 * jpeg
 
 ```
-$libimagephp->conversion->set('webp');
+$simplifyImage->conversion->set('webp');
 ```
 
 ## Crop
@@ -60,7 +60,7 @@ Options:
 * v_rectangle
 
 ```
-$libimagephp->crop->shape->set('square');
+$simplifyImage->crop->shape->set('square');
 ```
 
 **Position**
@@ -82,7 +82,7 @@ Options:
 * bottomRight
 
 ```
-$libimagephp->crop->position->set('right');
+$simplifyImage->crop->position->set('right');
 ```
 
 ## Image required
@@ -90,7 +90,7 @@ $libimagephp->crop->position->set('right');
 Specify that the image is required.
 
 ```
-$libimagephp->required();
+$simplifyImage->required();
 ```
 
 ## Prefix name
@@ -98,5 +98,5 @@ $libimagephp->required();
 Specify prefix in image name, example "user-myImage.png".
 
 ```
-$libImage->prefixName('user-');
+$simplifyImage->prefixName('user-');
 ```
