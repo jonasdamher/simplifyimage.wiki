@@ -3,7 +3,7 @@ Welcome to the simplifyImage wiki!
 ## Installation
 
 ```
-composer require jonasdamher/simplifyImage 
+composer require jonasdamher/simplifyimage 
 ```
 
 ## Usage
