@@ -11,7 +11,7 @@ composer require jonasdamher/simplifyimage
 ```
 require __DIR__ . '/vendor/autoload.php';
 
-$simplifyImage = new Jonasdamher\Simplifyimage \Image();
+$simplifyImage = new Jonasdamher\Simplifyimage\Image();
 ```
 
 ### Starter template
