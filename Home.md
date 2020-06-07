@@ -1,9 +1,9 @@
-Welcome to the simplifyimage wiki!
+Welcome to the simplifyImage wiki!
 
 ## Installation
 
 ```
-composer require jonasdamher/simplifyimage 
+composer require jonasdamher/simplifyImage 
 ```
 
 ## Usage
@@ -11,7 +11,7 @@ composer require jonasdamher/simplifyimage
 ```
 require __DIR__ . '/vendor/autoload.php';
 
-$simplifyimage = new Jonasdamher\Simplifyimage \Image();
+$simplifyImage = new Jonasdamher\Simplifyimage \Image();
 ```
 
 ### Starter template
@@ -21,12 +21,12 @@ Basic configuration to use the library.
 ```
 require __DIR__ . '/vendor/autoload.php';
 
-$simplifyimage = new Jonasdamher\Simplifyimage\Image();
+$simplifyImage = new Jonasdamher\Simplifyimage\Image();
 
-$simplifyimage->path->set('public/images/users/');
-$simplifyimage->nameImputFile('image_user');
+$simplifyImage->path->set('public/images/users/');
+$simplifyImage->nameImputFile('image_user');
 
-$upload = $simplifyimage->upload();
+$upload = $simplifyImage->upload();
 
 ```
 
