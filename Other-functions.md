@@ -56,8 +56,8 @@ Options:
 
 * square
 * circle
-* h_rectangle 
-* v_rectangle
+* horizontalRentangle
+* verticalRectangle
 
 ```
 $simplifyImage->crop->shape->set('square');
