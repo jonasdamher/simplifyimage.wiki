@@ -1,4 +1,4 @@
-Welcome to the simplifyImage wiki!
+Welcome to the **SimplifyImage** wiki!
 
 ## Installation
 
